@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+src/idensity/__init__.py
+src/idensity/cli.py
+src/idensity/core.py
+src/idensity.egg-info/PKG-INFO
+src/idensity.egg-info/SOURCES.txt
+src/idensity.egg-info/dependency_links.txt
+src/idensity.egg-info/entry_points.txt
+src/idensity.egg-info/requires.txt
+src/idensity.egg-info/top_level.txt
