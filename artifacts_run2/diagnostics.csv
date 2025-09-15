@@ -1,0 +1,2 @@
+F,DF,r,T,spread_cutoff,delta_band,k_max,quotes_used,smile_model,call_smoothing_opt,neg_area_penalty,pdf_mass_check
+6653.621061699594,0.9867582391567423,0.04547222765546321,0.29315068493150687,0.058694276675294775,"(0.01, 0.9)",0.18,253,SVI,1e-08,0.0,0.9999999999999999
